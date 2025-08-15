@@ -16,8 +16,8 @@ jar {
 }
 
 java {
-    sourceCompatibility = JavaVersion.VERSION_1_8
-    targetCompatibility = JavaVersion.VERSION_1_8
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
 }
 
 repositories {
@@ -51,9 +51,9 @@ dependencies {
     api 'ch.qos.logback:logback-classic:1.2.3'
     api 'org.apache.logging.log4j:log4j-core:2.1'
 
-    // JAXB and JAXWS
-    api 'javax.xml.bind:jaxb-api:2.3.0'
-    api 'javax.xml.ws:jaxws-api:2.3.0'
+    // JAXB and JAXWS - replaced with Jakarta EE equivalents
+    api 'jakarta.xml.bind:jakarta.xml.bind-api:4.0.1'
+    api 'jakarta.xml.ws:jakarta.xml.ws-api:4.0.1'
     
     // Test dependencies
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
