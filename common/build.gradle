@@ -50,6 +50,10 @@ dependencies {
     api 'org.slf4j:slf4j-api:1.7.30'
     api 'ch.qos.logback:logback-classic:1.2.3'
     api 'org.apache.logging.log4j:log4j-core:2.1'
+
+    // JAXB and JAXWS
+    api 'javax.xml.bind:jaxb-api:2.3.0'
+    api 'javax.xml.ws:jaxws-api:2.3.0'
     
     // Test dependencies
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
